@@ -1,0 +1,6 @@
+# Versions the code was tested with (Python 3.12, CUDA 12.6 build of PyTorch).
+torch==2.12.1
+torchvision==0.27.1
+numpy==2.3.5
+pillow==12.0.0
+pandas==3.0.0  # only needed by utils/preprocess_tiny_imagenet.py
